@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/gpreston3000/iptv-epg/main/epg6.xml.gz"
 #EXT-X-CREDENTIALS:[{"provider": "strong", "dns": "http://cf.hellen.live", "username": "816612c3e6", "password": "8b8edc9569"}]
 #EXTINF:0 CUID="0" tvg-name="EPGenius" tvg-id="EPGenius" tvg-logo="https://raw.githubusercontent.com/K-yzu/Logos/390c17f57d8b5e58353ca0dad8d1dd638a3fe95b/MISC/EPGenius%20Logo%20Cube.gif" group-title="EPGenius",Play this to learn that EPGenius is a free service
 https://epgenius.org/static/1.ts
