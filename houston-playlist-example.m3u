@@ -1,0 +1,27 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/gpreston3000/iptv-epg/main/epg6.xml.gz"
+#EXT-X-CREDENTIALS:[{"provider": "strong", "dns": "http://cf.hellen.live", "username": "816612c3e6", "password": "8b8edc9569"}]
+
+#EXTINF:0 CUID="3169596" tvg-name="NBC 2 (KPRC) HOUSTON (H)" tvg-id="kprc.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/us-local/nbc-2-kprc-us.png?raw=true" group-title="🏠 Houston Channels",NBC 2 (KPRC) HOUSTON (H)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1820085.ts
+
+#EXTINF:0 CUID="1756" tvg-name="CBS 11 (khou) Houston" tvg-id="khou.us" tvg-logo="https://logo.m3uassets.com/cbshouston.png" group-title="🏠 Houston Channels",CBS 11 (khou) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430005.ts
+
+#EXTINF:0 CUID="1464" tvg-name="FOX 26 (kriv) Houston" tvg-id="kriv.us" tvg-logo="https://logo.m3uassets.com/houstonfox26.png" group-title="🏠 Houston Channels",FOX 26 (kriv) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/429387.ts
+
+#EXTINF:0 CUID="2212" tvg-name="ABC 13 (ktrk) Houston" tvg-id="ktrk.us" tvg-logo="https://logo.m3uassets.com/houstonabc13.png" group-title="🏠 Houston Channels",ABC 13 (ktrk) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430281.ts
+
+#EXTINF:0 CUID="3170015" tvg-name="NBC (KPRC) HOUSTON (A)" tvg-id="kprc.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC.png?raw=true" group-title="🏠 Houston Channels",NBC (KPRC) HOUSTON (A)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1820086.ts
+
+#EXTINF:0 CUID="3170016" tvg-name="NBC (KPRC) HOUSTON, TX (D)" tvg-id="kprc.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC.png?raw=true" group-title="🏠 Houston Channels",NBC (KPRC) HOUSTON, TX (D)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1820087.ts
+
+#EXTINF:0 CUID="1628" tvg-name="CW 39 (kiah) Houston" tvg-id="kiah.us" tvg-logo="https://logo.m3uassets.com/cw.png" group-title="🏠 Houston Channels",CW 39 (kiah) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430322.ts
+
+# Add more channels or other categories here...
+#EXTINF:0 CUID="9999" tvg-name="Sample Channel" tvg-id="sample.us" tvg-logo="https://example.com/logo.png" group-title="Other Category",Sample Channel
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/99999.ts
