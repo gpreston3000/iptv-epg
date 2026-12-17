@@ -1,0 +1,39 @@
+name: Sync EPG from Original Source
+
+on:
+  schedule:
+    # Run every 4 hours (matching the original repo's update schedule)
+    - cron: '0 */4 * * *'
+  workflow_dispatch: # Allow manual trigger
+
+jobs:
+  sync-epg:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      
+    - name: Download latest EPG from original source
+      run: |
+        curl -L -o epg6.xml.gz "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz"
+        echo "Downloaded EPG file"
+        ls -lh epg6.xml.gz
+        
+    - name: Check if file changed
+      id: check_changes
+      run: |
+        if git diff --quiet epg6.xml.gz; then
+          echo "changed=false" >> $GITHUB_OUTPUT
+        else
+          echo "changed=true" >> $GITHUB_OUTPUT
+        fi
+        
+    - name: Commit and push if changed
+      if: steps.check_changes.outputs.changed == 'true'
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        git add epg6.xml.gz
+        git commit -m "Auto-sync EPG from original source - $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+        git push
