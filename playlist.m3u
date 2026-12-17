@@ -1,5 +1,87 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/gpreston3000/iptv-epg/main/epg6.xml.gz"
 #EXT-X-CREDENTIALS:[{"provider": "strong", "dns": "http://cf.hellen.live", "username": "816612c3e6", "password": "8b8edc9569"}]
+#EXTINF:0 CUID="844880" tvg-name="CBS (Houston)" tvg-id="khou.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/KHOU.png?raw=true" group-title="🏠 Houston Channels",CBS (Houston)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430108.ts
+#EXTINF:0 CUID="5732220" tvg-name="Houston Texans" tvg-id="local.gr" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NFL%20Teams/AFC/Houston%20Texans.png?raw=true" group-title="🏠 Houston Channels",Houston Texans
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1025990.ts
+#EXTINF:0 CUID="844898" tvg-name="FOX (Houston)" tvg-id="kriv.us" tvg-logo="https://logo.m3uassets.com/houstonfox26.png" group-title="🏠 Houston Channels",FOX (Houston)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/429450.ts
+#EXTINF:0 CUID="844899" tvg-name="CBS (Houston)" tvg-id="khou.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/KHOU.png?raw=true" group-title="🏠 Houston Channels",CBS (Houston)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430108.ts
+#EXTINF:0 CUID="3325" tvg-name="Houston Rockets" tvg-id="HoustonRockets.nba" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBA%20Teams/Western/Houston%20Rockets.png?raw=true" group-title="🏠 Houston Channels",Houston Rockets
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/633391.ts
+#EXTINF:0 CUID="3132" tvg-name="Houston Astros" tvg-id="HoustonAstros.mlb" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/MLB%20Teams/American/Houston%20Astros.png?raw=true" group-title="🏠 Houston Channels",Houston Astros
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1904205.ts
+#EXTINF:0 CUID="3730347" tvg-name="Nicholls @ Houston Christian" tvg-id="teamarr-event-401924957" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/NichollsColonels/HoustonChristianHuskies/logo.png?style=4&amp;logo=true&amp;fallback=true" group-title="🏠 Houston Channels" dsx-slot="05",Nicholls @ Houston Christian
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1858145.ts
+#EXTINF:-1 CUID="dsx-wcbb-2d62aba2d56901359c85" dsx-managed="womens-college-copy" dsx-source-key="2d62aba2d56901359c85" group-title="🏠 Houston Channels" tvg-id="teamarr-event-401923488" tvg-logo="https://game-thumbs.swvn.io/womens-college-basketball/SamHoustonBearkats/TexasA%26MAggies/logo.png?style=1&amp;logo=true&amp;fallback=false" tvg-name="Sam Houston vs. Texas A&amp;M",Sam Houston vs. Texas A&M
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2153069.ts
+#EXTINF:-1 CUID="dsx-wcbb-f7bce870d238d9574ed7" dsx-managed="womens-college-copy" dsx-source-key="f7bce870d238d9574ed7" group-title="🏠 Houston Channels" tvg-id="teamarr-event-401922661" tvg-logo="https://game-thumbs.swvn.io/womens-college-basketball/NichollsColonels/HoustonChristianHuskies/logo.png?style=1&amp;logo=true&amp;fallback=false" tvg-name="Nicholls vs. Houston Christian",Nicholls vs. Houston Christian
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2153057.ts
+#EXTINF:0 CUID="3169596" tvg-name="NBC 2 (KPRC) HOUSTON (H) ᴿᴬᵂ" tvg-id="kprc.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/us-local/nbc-2-kprc-us.png?raw=true" group-title="🏠 Houston Channels",NBC 2 (KPRC) HOUSTON (H) ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1820085.ts
+#EXTINF:0 CUID="3170015" tvg-name="NBC (KPRC) HOUSTON (A) ᴿᴬᵂ" tvg-id="kprc.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC.png?raw=true" group-title="🏠 Houston Channels",NBC (KPRC) HOUSTON (A) ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1819975.ts
+#EXTINF:0 CUID="3170016" tvg-name="NBC (KPRC) HOUSTON, TX (D) ᴿᴬᵂ" tvg-id="kprc.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/NBC.png?raw=true" group-title="🏠 Houston Channels",NBC (KPRC) HOUSTON, TX (D) ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1820368.ts
+#EXTINF:0 CUID="1464" tvg-name="FOX 26 (kriv) Houston" tvg-id="kriv.us" tvg-logo="https://logo.m3uassets.com/houstonfox26.png" group-title="🏠 Houston Channels",FOX 26 (kriv) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/429450.ts
+#EXTINF:0 CUID="1551" tvg-name="FOX (kriv)" tvg-id="kriv.us" tvg-logo="https://logo.m3uassets.com/fox.png" group-title="🏠 Houston Channels",FOX (kriv)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/429363.ts
+#EXTINF:0 CUID="2212" tvg-name="ABC 13 (ktrk) Houston" tvg-id="ktrk.us" tvg-logo="https://logo.m3uassets.com/houstonabc13.png" group-title="🏠 Houston Channels",ABC 13 (ktrk) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430321.ts
+#EXTINF:0 CUID="2219" tvg-name="ABC 8 (wchs) Charleston" tvg-id="wchs.us" tvg-logo="https://logo.m3uassets.com/abc13ktrk.png" group-title="🏠 Houston Channels",ABC 8 (wchs) Charleston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430242.ts
+#EXTINF:0 CUID="1756" tvg-name="CBS 11 (khou) Houston" tvg-id="khou.us" tvg-logo="https://logo.m3uassets.com/cbshouston.png" group-title="🏠 Houston Channels",CBS 11 (khou) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/430108.ts
+#EXTINF:0 CUID="492" tvg-name="CBS 11 HOUSTON TX (KHOU)" tvg-id="khou.us" tvg-logo="https://logo.m3uassets.com/cbshoustontx.png" group-title="🏠 Houston Channels",CBS 11 HOUSTON TX (KHOU)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/411644.ts
+#EXTINF:0 CUID="1628" tvg-name="Cw 39 (kiah) Houston" tvg-id="kiah.us" tvg-logo="https://logo.m3uassets.com/cw.png" group-title="🏠 Houston Channels",Cw 39 (kiah) Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/755267.ts
+#EXTINF:0 CUID="1627" tvg-name="Cw 39[miami]" tvg-id="cw39kiahhouston.us" tvg-logo="https://logo.m3uassets.com/cw.png" group-title="🏠 Houston Channels",Cw 39[miami]
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/429610.ts
+#EXTINF:0 CUID="6330646" tvg-name="Fox 26 Local Houston" tvg-id="foxkrivhouston.us" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="🏠 Houston Channels",Fox 26 Local Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2163049.ts
+#EXTINF:0 CUID="6330732" tvg-name="Houston Astros" tvg-id="HoustonAstros.mlb" tvg-logo="https://logo.m3uassets.com/mlbhoustonastros.png" group-title="🏠 Houston Channels",Houston Astros
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162963.ts
+#EXTINF:0 CUID="6330733" tvg-name="Houston Rockets" tvg-id="HoustonRockets.nba" tvg-logo="https://logo.m3uassets.com/houstonrockets.png" group-title="🏠 Houston Channels",Houston Rockets
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162962.ts
+#EXTINF:0 CUID="6565811" tvg-name="Sam Houston vs UL Monroe" tvg-id="dummy-6565811" tvg-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true" group-title="🏠 Houston Channels" dsx-provider-title="Sam Houston vs UL Monroe @ Nov 19 4:00 PM :Disney+ USA  92" dsx-provider-guide="dummy-6565811" dsx-provider-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true",Sam Houston vs UL Monroe
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2238675.ts
+#EXTINF:0 CUID="6565820" tvg-name="Houston Christian vs Bryant (First Round)" tvg-id="dummy-6565820" tvg-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true" group-title="🏠 Houston Channels" dsx-provider-title="Houston Christian vs Bryant (First Round) @ Nov 19 4:00 PM :Disney+ USA  101" dsx-provider-guide="dummy-6565820" dsx-provider-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true",Houston Christian vs Bryant (First Round)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2238666.ts
+#EXTINF:0 CUID="6565847" tvg-name="Georgia Southern vs Houston Christian" tvg-id="dummy-6565847" tvg-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true" group-title="🏠 Houston Channels" dsx-provider-title="Georgia Southern vs Houston Christian @ Nov 19 5:00 PM :Disney+ USA  128" dsx-provider-guide="dummy-6565847" dsx-provider-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true",Georgia Southern vs Houston Christian
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2238639.ts
+#EXTINF:0 CUID="6565875" tvg-name="#8 Houston vs #11 Kansas (Championship)" tvg-id="dummy-6565875" tvg-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true" group-title="🏠 Houston Channels" dsx-provider-title="#8 Houston vs #11 Kansas (Championship) @ Nov 19 8:00 PM :Disney+ USA  156" dsx-provider-guide="dummy-6565875" dsx-provider-logo="https://github.com/TDWillingham/tv-logos/blob/master/misc/media/disney-plus.png?raw=true",#8 Houston vs #11 Kansas (Championship)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2238611.ts
+#EXTINF:0 CUID="6273884" tvg-name="Nicholls vs. Houston Christian" tvg-id="teamarr-event-401924957" tvg-logo="https://game-thumbs.swvn.io/mens-college-basketball/NichollsColonels/HoustonChristianHuskies/logo.png?style=4&amp;logo=true&amp;fallback=true" group-title="🏠 Houston Channels" dsx-provider-title="US (ESPN+ 118) | Nicholls vs. Houston Christian Dec 17 8:30PM ET (2026-12-17 20:30:10)" dsx-provider-guide="dummy-6273884" dsx-provider-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/ESPN+.png?raw=true",Nicholls vs. Houston Christian
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2152982.ts
+#EXTINF:0 CUID="6273797" tvg-name="Sam Houston vs. Texas A&amp;M" tvg-id="teamarr-event-401923488" tvg-logo="https://game-thumbs.swvn.io/womens-college-basketball/SamHoustonBearkats/TexasA%26MAggies/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="🏠 Houston Channels" dsx-provider-title="US (ESPN+ 031) | Basketball: Sam Houston vs. Texas A&amp;M (Sam Houston vs. Texas A&amp;M) (2026-12-17 15:00:05)" dsx-provider-guide="dummy-6273797" dsx-provider-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/ESPN+.png?raw=true",Sam Houston vs. Texas A&M
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2153069.ts
+#EXTINF:0 CUID="6273809" tvg-name="Nicholls vs. Houston Christian" tvg-id="teamarr-event-401922661" tvg-logo="https://game-thumbs.swvn.io/womens-college-basketball/NichollsColonels/HoustonChristianHuskies/logo.png?style=1&amp;logo=true&amp;fallback=false" group-title="🏠 Houston Channels" dsx-provider-title="US (ESPN+ 043) | Nicholls vs. Houston Christian Dec 17 6:00PM ET (2026-12-17 18:00:00)" dsx-provider-guide="dummy-6273809" dsx-provider-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/ESPN+.png?raw=true",Nicholls vs. Houston Christian
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2153057.ts
+#EXTINF:0 CUID="6607658" tvg-name="Florida Goats at Houston Volts" tvg-id="dummy-6607658" tvg-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/Fubo.png?raw=true" group-title="🏠 Houston Channels" dsx-provider-title="Florida Goats at Houston Volts @ Nov 19 11:00 PM :Fubo US  13" dsx-provider-guide="dummy-6607658" dsx-provider-logo="https://github.com/K-yzu/Logos/blob/main/STREAMING%20SERVICES/Fubo.png?raw=true",Florida Goats at Houston Volts
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2239207.ts
+#EXTINF:0 CUID="1133074" tvg-name="Abc13 Houston" tvg-id="abc13houston.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="🏠 Houston Channels",Abc13 Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1537024.ts
+#EXTINF:0 CUID="1133180" tvg-name="Cbs Houston News (khou 11)" tvg-id="cbshouston.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="🏠 Houston Channels",Cbs Houston News (khou 11)
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1536918.ts
+#EXTINF:0 CUID="1133318" tvg-name="Fox 26 Houston" tvg-id="foxhouston.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="🏠 Houston Channels",Fox 26 Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1536780.ts
+#EXTINF:0 CUID="1714329" tvg-name="Fox 26 Houston" tvg-id="dummy-1714329" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Froku-logo-png-transparent.png&f=1&nofb=1&ipt=3cfd259fb6c1a991e856b843111e6dbf7ccec73a376d8bf92d35ea30bc0655e2" group-title="🏠 Houston Channels",Fox 26 Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1476400.ts
+#EXTINF:0 CUID="1714422" tvg-name="Ktrk Abc13 Houston" tvg-id="dummy-1714422" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.freebiesupply.com%2Flogos%2Flarge%2F2x%2Froku-logo-png-transparent.png&f=1&nofb=1&ipt=3cfd259fb6c1a991e856b843111e6dbf7ccec73a376d8bf92d35ea30bc0655e2" group-title="🏠 Houston Channels",Ktrk Abc13 Houston
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/1476307.ts
+#EXTINF:0 CUID="6332118" tvg-name="Little Rock, Ar Kark Nbc 4 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ" tvg-id="kark.us" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="🏠 Houston Channels",Little Rock, Ar Kark Nbc 4 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162230.ts
+#EXTINF:0 CUID="6332119" tvg-name="Little Rock, Ar Katv Abc 7 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ" tvg-id="katv.us" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="🏠 Houston Channels",Little Rock, Ar Katv Abc 7 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162229.ts
+#EXTINF:0 CUID="6332120" tvg-name="Little Rock, Ar Kets Pbs 2 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ" tvg-id="kets.us" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="🏠 Houston Channels",Little Rock, Ar Kets Pbs 2 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162228.ts
+#EXTINF:0 CUID="6332121" tvg-name="Little Rock, Ar Kthv Cbs 11 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ" tvg-id="kthv.us" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="🏠 Houston Channels",Little Rock, Ar Kthv Cbs 11 A3 Hd Houston ᶜᶦᵗʸ ᴿᴬᵂ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/2162227.ts
+#EXTINF:0 CUID="393" tvg-name="Telemundo (ktmd) Houston ᴴᴰ" tvg-id="ktmd.us" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Telemundo.png?raw=true" group-title="🏠 Houston Channels",Telemundo (ktmd) Houston ᴴᴰ
+http://cf.hellen.live/live/816612c3e6/8b8edc9569/927170.ts
 #EXTINF:0 CUID="0" tvg-name="EPGenius" tvg-id="EPGenius" tvg-logo="https://raw.githubusercontent.com/K-yzu/Logos/390c17f57d8b5e58353ca0dad8d1dd638a3fe95b/MISC/EPGenius%20Logo%20Cube.gif" group-title="EPGenius",Play this to learn that EPGenius is a free service
 https://epgenius.org/static/1.ts
 #EXTINF:0 CUID="5346034" tvg-name="### LOCAL NETWORKS ###" tvg-id="local.gr" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.gifer.com%2FYo1W.gif&f=1&nofb=1&ipt=6b95833a4d45974a86faf8d806020ce2a1b4334bd3fa0f54656ebde87900aaa1" group-title="🇺🇸 TV Guide (USA)",### LOCAL NETWORKS ###
